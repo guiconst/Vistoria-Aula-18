@@ -9,6 +9,30 @@ O app registra o estado do veiculo na retirada e na devolucao com foto (camera n
 - Bucket: `laudos-veiculos`
 - Plugins: `@capacitor/camera`, `@capacitor/geolocation`, `@capacitor/local-notifications`
 
+## Demonstracao do app
+
+Prints do app rodando no Android (APK gerado pelo GitHub Actions).
+
+### Telas do aplicativo
+
+| Login | Permissao da camera | Permissao do GPS |
+| :---: | :---: | :---: |
+| <img src="docs/prints/01-login.webp" width="220" alt="Tela de login"> | <img src="docs/prints/02-permissao-camera.webp" width="220" alt="Permissao da camera"> | <img src="docs/prints/03-permissao-gps.webp" width="220" alt="Permissao do GPS"> |
+
+| Notificacao local | Vistorias registradas |
+| :---: | :---: |
+| <img src="docs/prints/04-permissao-notificacao.webp" width="220" alt="Permissao de notificacao"> | <img src="docs/prints/05-vistorias-registradas.webp" width="220" alt="Lista de vistorias"> |
+
+### Supabase
+
+Registros gravados na tabela `vistorias_veiculos`:
+
+<img src="docs/prints/06-supabase-tabela.png" width="900" alt="Tabela vistorias_veiculos no Supabase">
+
+Arquivos de imagem salvos no bucket `laudos-veiculos`:
+
+<img src="docs/prints/07-supabase-storage.png" width="900" alt="Bucket laudos-veiculos no Supabase Storage">
+
 ## Passo 1 - Supabase
 
 Crie um projeto em https://supabase.com.
