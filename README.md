@@ -23,16 +23,6 @@ Prints do app rodando no Android (APK gerado pelo GitHub Actions).
 | :---: | :---: |
 | <img src="docs/prints/04-permissao-notificacao.webp" width="220" alt="Permissao de notificacao"> | <img src="docs/prints/05-vistorias-registradas.webp" width="220" alt="Lista de vistorias"> |
 
-### Supabase
-
-Registros gravados na tabela `vistorias_veiculos`:
-
-<img src="docs/prints/06-supabase-tabela.png" width="900" alt="Tabela vistorias_veiculos no Supabase">
-
-Arquivos de imagem salvos no bucket `laudos-veiculos`:
-
-<img src="docs/prints/07-supabase-storage.png" width="900" alt="Bucket laudos-veiculos no Supabase Storage">
-
 ## Passo 1 - Supabase
 
 Crie um projeto em https://supabase.com.
