@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="224" fill="#0A0A0A"/>
+  <g transform="translate(512 500) scale(1.14)">
+    <!-- anel 360 -->
+    <path d="M -250 0 A 250 250 0 1 1 150 200" fill="none" stroke="#EF2B2B" stroke-width="34" stroke-linecap="round"/>
+    <path d="M 114 227 L 172.8 230.4 L 127.2 169.6 Z" fill="#EF2B2B" stroke="#EF2B2B" stroke-width="10" stroke-linejoin="round"/>
+    <!-- carro (vista lateral) -->
+    <path d="M -165 52 L -165 5 Q -165 -12 -148 -16 L -105 -26 L -62 -82 Q -52 -94 -36 -94 L 50 -94 Q 68 -94 78 -80 L 110 -30 L 148 -22 Q 165 -18 165 0 L 165 52 Q 165 62 155 62 L -155 62 Q -165 62 -165 52 Z" fill="#FFFFFF"/>
+    <path d="M -50 -72 L -88 -28 L -4 -28 L -4 -72 Z M 14 -72 L 14 -28 L 88 -28 L 62 -72 Z" fill="#0A0A0A"/>
+    <circle cx="-95" cy="64" r="34" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="14"/>
+    <circle cx="95" cy="64" r="34" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="14"/>
+    <circle cx="-95" cy="64" r="10" fill="#EF2B2B"/>
+    <circle cx="95" cy="64" r="10" fill="#EF2B2B"/>
+  </g>
+</svg>

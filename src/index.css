@@ -2,9 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
-body { @apply bg-neutral-100 text-neutral-900 font-sans antialiased; }
-.input { @apply w-full rounded-lg border border-neutral-300 bg-white px-3 py-2.5 text-sm outline-none focus:border-red-600 focus:ring-2 focus:ring-red-600/20; }
-.btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-bold transition disabled:opacity-50; }
-.btn-red { @apply btn bg-red-600 text-white hover:bg-red-700; }
+body {
+  @apply bg-neutral-950 text-neutral-900 font-sans antialiased;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.input { @apply w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3.5 py-3 text-sm outline-none transition focus:border-red-600 focus:bg-white focus:ring-4 focus:ring-red-600/15; }
+.label { @apply mb-1 block text-xs font-bold text-neutral-500; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-bold transition active:scale-[.98] disabled:opacity-50; }
+.btn-red { @apply btn bg-red-600 text-white shadow-lg shadow-red-600/30 hover:bg-red-700; }
 .btn-dark { @apply btn bg-neutral-900 text-white hover:bg-black; }
 .btn-line { @apply btn border border-neutral-300 bg-white text-neutral-800 hover:bg-neutral-50; }
+.card { @apply rounded-3xl bg-white p-5 shadow-xl shadow-black/20; }
+.fade-in { animation: fade .4s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .fade-in { animation: none; } }
